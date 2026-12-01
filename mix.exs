@@ -38,6 +38,7 @@ defmodule Poke.MixProject do
       {:postgrex, ">= 0.0.0"},
       {:phoenix_html, "~> 4.1"},
       {:phoenix_live_reload, "~> 1.2", only: :dev},
+      {:tidewave, "~> 0.9", only: :dev},
       {:phoenix_live_view, "~> 1.0.0"},
       {:floki, ">= 0.35.0"},
       {:phoenix_live_dashboard, "~> 0.8.3"},
